@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="GreenCommerce QA Automation Suite">
+    <test name="GreenCommerce Tests">
+        <classes>
+            <class name="tests.EndtoEndTests"/>
+            <class name="tests.ValidationTests"/>
+        </classes>
+    </test>
+</suite>
